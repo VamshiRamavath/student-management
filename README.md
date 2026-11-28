@@ -325,9 +325,3 @@ Use cURL to test the student and course REST APIs.
 ## Author
 
 **Ramavath Vamshi**
-
-GitHub: [VamshiRamavath](https://github.com/VamshiRamavath)
-
-## GitHub Repository
-
-[Student Management System](https://github.com/VamshiRamavath/student-management)
